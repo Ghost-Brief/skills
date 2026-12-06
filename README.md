@@ -18,6 +18,8 @@ They're small and brand-agnostic, written to be edited. Take them and fold them 
 
 **[brand-voice-architect](skills/brand-voice-architect/SKILL.md)**: an interview engine that turns scattered copy preferences into brand writing guidelines substantive enough for an AI to write from reliably.
 
+**[skill-library](skills/skill-library/SKILL.md)**: a catalog of every skill your team has built, shown as cards with what each one does, when to use it, who owns it and when it last changed. It reads from one registry file, so the list looks the same in Claude, ChatGPT, Gemini or Copilot. Fill in [`skills-registry.yaml`](skills/skill-library/skills-registry.yaml) with your own skills before you install it.
+
 We recommend using these skills together. Each skill serves a specific purpose, and when you combine them all they can help you build a voice and writing system for any brand with stronger, more consistent outputs.
 
 ## Install
