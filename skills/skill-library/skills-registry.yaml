@@ -1,0 +1,99 @@
+# Skill registry: the list the skill library reads every time it runs.
+# Add one entry per skill. Whoever adds or changes a skill updates its entry
+# in the same sitting, including last_updated.
+#
+# Card fields (people read these):
+#   display_name   Card title, in plain words
+#   name           How to call the skill; shown in small type under the title
+#   purpose        What it does, one or two sentences, no jargon
+#   use_when       When to reach for it, one line
+#   teams          Tags; also become the filter buttons
+#   owner          Who to ask about it or report a problem to (optional)
+#   applies_to     Only if the skill covers one brand, product, client or region (optional)
+#   added          Date the skill joined the library (YYYY-MM-DD)
+#   last_updated   Date of the last real change (YYYY-MM-DD). If your AI tool
+#                  keeps version history for skills, the library uses that first
+#                  and this field is the fallback.
+#   version        Optional version number, shown with the date
+#
+# Library fields:
+#   status         active | beta | deprecated (deprecated is hidden by default)
+#   always_applies true for skills that apply to most work, like a writing check
+#   path           Where the skill file lives, for maintainers (never shown on cards)
+
+library:
+  name: "Skill library"
+  owner: "Library owner"
+  request_a_skill: "The channel or person to ask for a new skill"
+
+skills:
+
+  # Example entries. Replace them with your own.
+
+  - name: writing-check
+    display_name: "Writing check"
+    purpose: "Reviews any draft and removes the patterns that make writing read as machine-made."
+    use_when: "Run it on anything a customer, partner or the public will read."
+    teams: [marketing, sales, support, leadership]
+    owner: "Skill owner"
+    status: active
+    always_applies: true
+    added: 2026-09-15
+    last_updated: 2026-11-20
+    path: skills/writing-check/SKILL.md
+
+  - name: brand-voice
+    display_name: "Brand voice"
+    purpose: "Writes copy in the company's voice, using the approved key messages and words to avoid."
+    use_when: "Use it for any external copy, from ads to sales decks."
+    teams: [marketing, sales]
+    owner: "Skill owner"
+    status: active
+    added: 2026-08-01
+    last_updated: 2026-10-28
+    path: skills/brand-voice/SKILL.md
+
+  - name: email-builder
+    display_name: "Email builder"
+    purpose: "Asks a few quick questions about the email, then builds it from the approved component library."
+    use_when: "Use it for any promotional or customer email."
+    teams: [marketing, design]
+    owner: "Skill owner"
+    status: active
+    added: 2026-07-10
+    last_updated: 2026-12-02
+    path: skills/email-builder/SKILL.md
+
+  - name: subject-line-tester
+    display_name: "Subject line tester"
+    purpose: "Drafts subject lines and preheaders and pairs them into A/B tests."
+    use_when: "Use it before scheduling any send you want to test."
+    teams: [marketing]
+    owner: "Skill owner"
+    status: beta
+    added: 2026-11-25
+    last_updated: 2026-11-25
+    path: skills/subject-line-tester/SKILL.md
+
+  - name: expense-tracker
+    display_name: "Expense tracker"
+    purpose: "Logs a receipt or billing email into the team's expense sheet in the right format."
+    use_when: "Use it whenever a new tool, subscription or one-off cost comes in."
+    teams: [operations, leadership]
+    owner: "Skill owner"
+    status: active
+    added: 2026-06-05
+    last_updated: 2026-06-05
+    path: skills/expense-tracker/SKILL.md
+
+  - name: product-launch-brief
+    display_name: "Launch brief"
+    purpose: "Turns product notes into a launch brief with audience, key message and channel plan."
+    use_when: "Use it at the start of any launch for the mobile app."
+    teams: [marketing, product]
+    owner: "Skill owner"
+    applies_to: "Mobile app"
+    status: active
+    added: 2026-10-12
+    last_updated: 2026-11-04
+    path: skills/product-launch-brief/SKILL.md
