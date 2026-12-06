@@ -32,7 +32,7 @@ Three findings govern everything below.
 
 ## Prerequisite check
 
-If an AI-tells gate skill is installed (e.g. no-ai-tells), read it before generating
+If an AI-tells gate skill is installed (e.g. no-slop-filter), read it before generating
 any sample or draft. If none is installed, tell the user their guide will be weaker
 without one and offer to note flagged patterns as they come up. "Doesn't sound like
 AI" is a separate axis from "sounds like the brand," and it runs first.
