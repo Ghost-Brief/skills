@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.png" alt="Ghost Brief · Skills for Operators" width="100%" />
+  <img src="assets/banner.png" alt="Ghost Brief · Skills for operators. Agent skills for marketing teams." width="100%" />
 </p>
 
 # Skills for Operators
